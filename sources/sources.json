@@ -866,5 +866,280 @@
     "key_quote": "",
     "relevance_to_sharp": "A concrete, on-screen example of physical availability being rebuilt as a protocol: the agent completes the purchase inside the conversation, so the merchant's catalogue has to already be machine-readable before the moment a shopper asks.",
     "status": "collected"
+  },
+  {
+    "id": "cb-c1-01",
+    "title": "Who wins when AI does the shopping? New evidence on agentic commerce",
+    "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior",
+      "retailer-impact",
+      "brand-strategy"
+    ],
+    "date_published": "2026-10-28",
+    "date_collected": "2026-12-01",
+    "publisher": "McKinsey & Company",
+    "summary": "Global survey of approximately 21,000 consumers across 11 markets finds that 53% used AI for shopping in the past three months; standalone AI tools (56%) outperform retailers' own AI assistants (27%) in most shopping phases; companies are not yet equipped to meet rising demand, and laggard categories like grocery and beauty are catching up quickly through agentic commerce.",
+    "key_quote": "agentic commerce is becoming the new engine of e-commerce",
+    "relevance_to_sharp": "Establishes that more than half of global shoppers now use third-party AI tools rather than retailers' own branded assistants in the discovery phase — the moment at which the brand's ownership of the discovery journey ends and agent-era availability begins.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-02",
+    "title": "New Visa Research Finds Consumer Trust is Accelerating the Path to Agentic Commerce",
+    "url": "https://investor.visa.com/news/news-details/2026/New-Visa-Research-Finds-Consumer-Trust-is-Accelerating-the-Path-to-Agentic-Commerce/default.aspx",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior",
+      "regulatory"
+    ],
+    "date_published": "2026-09-09",
+    "date_collected": "2026-12-01",
+    "publisher": "Visa",
+    "summary": "US Harris Poll (fielded May 2026, N=1,600) finds 72% of consumers have used an AI assistant yet only 23% trust generative AI with payment transactions; trust jumps to 61% when Visa is involved in the transaction, rising to 68% among adults 18-34 and 71% among frequent AI users.",
+    "key_quote": "72% of consumers having used an AI assistant, yet only 23% say they trust generative AI with payment transactions on their behalf",
+    "relevance_to_sharp": "Quantifies the trust gap between AI use for discovery versus for purchase completion — the fault line that separates the agent-influenced from the agent-autonomous, and the reason mental availability at the preference-formation stage still matters.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-03",
+    "title": "The Human and the Agent: The State of Agentic Commerce in Europe",
+    "url": "https://www.deloitte.com/dk/en/Industries/consumer/perspectives/ai-x-retail-the-state-of-agentic-commerce-in-europe.html",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior",
+      "retailer-impact"
+    ],
+    "date_published": "2026-07",
+    "date_collected": "2026-12-01",
+    "publisher": "Deloitte",
+    "summary": "Survey of 13,500 consumers across 15 European countries finds 56% have already used AI to shop at least once, but only 34% of UK consumers are willing to let AI make the purchase decision; privacy is the top concern in every generation; retailers must now serve two customers — the person and the AI agent advising that person.",
+    "key_quote": "A retailer now serves two customers: the person and the AI agent that advises that person",
+    "relevance_to_sharp": "European data showing a wide trust gap between AI-assisted discovery (56%) and AI-delegated purchase decisions (34% in UK) confirms the agent-buyer shift is partial, market-dependent, and trust-gated — Sharp's mental availability loop persists where humans retain final approval.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-04",
+    "title": "Gartner Survey Finds Consumers Want AI Shopping Help, But Not AI Purchase Decisions",
+    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-27-gartner-survey-finds-consumers-want-ai-shopping-help-but-not-ai-purchase-decisions",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior",
+      "brand-strategy"
+    ],
+    "date_published": "2026-05-27",
+    "date_collected": "2026-12-01",
+    "publisher": "Gartner",
+    "summary": "Gartner survey finds consumers want AI assistance in research and comparison but willingness to allow full AI purchase decisions tops out at just 11% even across lower-stakes categories; Gartner projects that by 2030, 20% of digital commerce transactions will be executed through AI platforms using on-platform checkout or by AI agents.",
+    "key_quote": "consumer willingness to let AI make purchase decisions topped out at 11% across lower-stakes categories",
+    "relevance_to_sharp": "Sets quantitative ceilings on how far purchase delegation currently reaches — 89% of consumers still make the final call themselves, keeping Sharp's mental availability loop active for the overwhelming majority of purchases today.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-01",
+    "title": "Agentic Scenarios Every Marketer Must Prepare For",
+    "url": "https://www.bcg.com/publications/2026/agentic-scenarios-every-marketer-must-prepare-for",
+    "source_type": "research-report",
+    "themes": [
+      "brand-strategy",
+      "retailer-impact"
+    ],
+    "date_published": "2026-03-25",
+    "date_collected": "2026-12-01",
+    "publisher": "BCG",
+    "summary": "BCG outlines four contrasting agentic commerce futures (open bazaar, brand data ecosystem resurgence, super-app embrace, creator-led authenticity revival) and argues that discoverability and desirability are critical in every scenario; retailers must choose between the destination strategy and the evaluation strategy; brand equity and answer engine optimization are durable across all futures.",
+    "key_quote": "Across all four agentic scenarios, two marketing principles will prove critical: discoverability and desirability",
+    "relevance_to_sharp": "Directly translates Sharp's physical availability (discoverability) and mental availability (desirability/brand equity) into the agent era, arguing both survive but shift in form — discoverability becomes structured data, desirability becomes answer-engine optimization.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-02",
+    "title": "How CPG Companies Win in Agentic Commerce in 2026",
+    "url": "https://www.bcg.com/publications/2026/how-cpg-companies-win-agentic-commerce",
+    "source_type": "research-report",
+    "themes": [
+      "brand-strategy",
+      "retailer-impact",
+      "consumer-behavior"
+    ],
+    "date_published": "2026",
+    "date_collected": "2026-12-01",
+    "publisher": "BCG",
+    "summary": "BCG argues CPG brands face a structural shift as AI agents disintermediate the shelf; winning brands must invest in structured product data, agentic feeds, and direct consumer relationships that pre-encode preferences before the agent acts; Mondelez, Unilever, and Mars cited as early movers building explicit agentic commerce strategies.",
+    "key_quote": "",
+    "relevance_to_sharp": "Applies the thesis to CPG's core scenario: Sharp's physical availability (shelf placement) gives way to being embedded in consumers' pre-encoded agent preferences, a fundamental restructuring of how CPG brands win at point of purchase.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-03",
+    "title": "From e-commerce to a-commerce: The state of agentic AI in consumer",
+    "url": "https://action.deloitte.com/insight/5130/from-e-commerce-to-a-commerce-the-state-of-agentic-ai-in-consumer",
+    "source_type": "research-report",
+    "themes": [
+      "brand-strategy",
+      "retailer-impact"
+    ],
+    "date_published": "2026-10-14",
+    "date_collected": "2026-12-01",
+    "publisher": "Deloitte",
+    "summary": "Survey of 200 CPG and retail executives finds 40% of CPG companies and 29% of retailers have not yet defined an agentic commerce strategy; 50-60% are already piloting capabilities; 77% of consumers already use GenAI for shopping, and more than half are open to letting AI agents make purchases on their behalf.",
+    "key_quote": "40% of CPG companies and 29% of retailers have not yet defined an a-commerce strategy",
+    "relevance_to_sharp": "Documents a widening strategy gap: retailers are moving faster than CPG brands to serve AI agents, suggesting physical (shelf) availability is evolving faster than the brand-equity side, leaving CPG brands exposed.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-01",
+    "title": "How Retailers Can Reinvent the Digital Flywheel for Agentic Commerce",
+    "url": "https://www.bcg.com/publications/2026/retailers-win-ai-shopping-agents",
+    "source_type": "research-report",
+    "themes": [
+      "retailer-impact",
+      "brand-strategy"
+    ],
+    "date_published": "2026",
+    "date_collected": "2026-12-01",
+    "publisher": "BCG",
+    "summary": "Retailer survey finds 68% expect agentic commerce to have a significant or transformational effect within two years; 91% fear losing the customer relationship; only 18% of retailers consider their marketplace agent-ready; the digital flywheel that drove retail growth must now serve agents as well as shoppers, and every historical intermediary eventually charged for position.",
+    "key_quote": "91% of retailers fear losing the customer relationship to agentic commerce",
+    "relevance_to_sharp": "Shows physical availability's new battlefield — the digital flywheel — and quantifies how few retailers are ready to serve the agent-customer that now controls the shelf; historical pattern of intermediaries charging for position suggests agents will replicate the paid-search margin model.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-02",
+    "title": "Retail's risky AI commerce bet",
+    "url": "https://www.retaildive.com/news/retails-ai-bet-risks-data-market-share/810202/",
+    "source_type": "analysis",
+    "themes": [
+      "retailer-impact",
+      "brand-strategy"
+    ],
+    "date_published": "2026-01-26",
+    "date_collected": "2026-12-01",
+    "publisher": "Retail Dive",
+    "summary": "Analysis of how retailers betting on external AI platforms (Gemini, Copilot) risk losing direct customer relationships and proprietary shopper data; 81% of retail executives expect GenAI to weaken brand loyalty by 2027; Etsy, Target and Walmart are already integrating with Google Gemini and Microsoft Copilot.",
+    "key_quote": "data ownership and the potential disintermediation of retailers are chief among the risks that external AI commerce poses to the industry",
+    "relevance_to_sharp": "Frames the sharp trade-off: joining external AI platforms gains reach but erodes the direct shopper relationship on which both physical and mental availability depended — the retailer becomes a supplier to the agent rather than the destination.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-03",
+    "title": "Europe's agentic commerce moment: Decision influence is here, execution is coming",
+    "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/europes-agentic-commerce-moment-decision-influence-is-here-execution-is-coming",
+    "source_type": "research-report",
+    "themes": [
+      "retailer-impact",
+      "consumer-behavior"
+    ],
+    "date_published": "2026-03-02",
+    "date_collected": "2026-12-01",
+    "publisher": "McKinsey & Company",
+    "summary": "Survey of European consumers (France, Germany, UK) finds 84% use AI in daily lives and 38% rely on it for product research; most common uses are comparing brands and prices (63%), learning about categories (55%), and product discovery (46%); fully autonomous purchasing remains limited; European retailers face a €240-320 billion AI opportunity.",
+    "key_quote": "AI is mostly influencing decisions upstream of checkout",
+    "relevance_to_sharp": "Maps where on the purchase funnel AI influence currently sits — decision influence is real but execution autonomy is not yet — showing mental availability's upstream effect is already being intermediated while the checkout moment is still largely human-controlled.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-04",
+    "title": "Exponential: Shopify's Fall '26 Edition",
+    "url": "https://www.shopify.com/news/fall-26-edition-merchant",
+    "source_type": "company-announcement",
+    "themes": [
+      "retailer-impact",
+      "tech-capability"
+    ],
+    "date_published": "2026-10-28",
+    "date_collected": "2026-12-01",
+    "publisher": "Shopify",
+    "summary": "Shopify's Fall '26 Edition launches Shop.md (a skill letting any AI agent search over a billion products and check out with Shop Pay), Shop Pay in personal AI agents including Meta Muse, ChatGPT, and others, plus 150+ features enabling merchants to sell through any AI agent; Shop Pay in AI agents is on by default; AI-referred orders grew 2.6x YoY.",
+    "key_quote": "AI agents can now buy products for shoppers through Shopify checkout",
+    "relevance_to_sharp": "Shopify embedding Shop Pay as the default checkout in leading AI agents makes physical availability in the agent layer a commodity infrastructure decision — merchants gain agent-era shelf presence by staying on Shopify, not by negotiating platform by platform.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-01",
+    "title": "Introducing ChatGPT Wallet",
+    "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+    "source_type": "company-announcement",
+    "themes": [
+      "tech-capability",
+      "retailer-impact"
+    ],
+    "date_published": "2026-11-13",
+    "date_collected": "2026-12-01",
+    "publisher": "OpenAI",
+    "summary": "OpenAI launches ChatGPT Wallet, built with American Express, Chase, Mastercard, and Visa, allowing AI agents to complete purchases using tokenized card credentials without seeing card details; each purchase requires biometric approval from the user; available to ChatGPT Pro subscribers via 'dots' in the US; OpenAI will not take a cut of transactions at launch.",
+    "key_quote": "",
+    "relevance_to_sharp": "A second OpenAI checkout mechanism (after scaling back ACP instant checkout in March 2026), establishing that network-token infrastructure with card-brand backing — not direct merchant integration — is the new physical availability layer for agent-era commerce.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-02",
+    "title": "AI-Sourced Traffic Insights: Adobe Digital Insights 2026",
+    "url": "https://business.adobe.com/resources/digital-trends-report.html",
+    "source_type": "research-report",
+    "themes": [
+      "tech-capability",
+      "retailer-impact",
+      "consumer-behavior"
+    ],
+    "date_published": "2026",
+    "date_collected": "2026-12-01",
+    "publisher": "Adobe Digital Insights",
+    "summary": "Drawing on over 1 trillion US retail visits, Adobe finds AI-referred traffic to US retail sites grew 393% YoY in Q1 2026 and 125% in Q2; AI-referred traffic converts 42% better than paid search and email; most AI shopping activity occurs on product and search pages rather than checkout; 39% of US consumers have used AI for shopping and 85% say it improved the experience.",
+    "key_quote": "AI-referred traffic converted 42% better than traditional channels like paid search and email",
+    "relevance_to_sharp": "Provides demand-side metrics confirming AI is a material discovery and consideration channel; growth at the top of the funnel without equivalent growth at checkout confirms agent influence is currently pre-purchase — physical availability still matters at checkout, but mental availability battles are shifting upstream.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-03",
+    "title": "Mastercard Advances Agentic Commerce With New Trust and Intelligence Services",
+    "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-Advances-Agentic-Commerce-With-New-Trust-and-Intelligence-Services/default.aspx",
+    "source_type": "company-announcement",
+    "themes": [
+      "tech-capability",
+      "regulatory"
+    ],
+    "date_published": "2026",
+    "date_collected": "2026-12-01",
+    "publisher": "Mastercard",
+    "summary": "Mastercard expands its Agent Pay framework with new trust and intelligence services forming the core of its Agent Pay Trust Framework; works with Cloudflare on privacy-preserving environments for AI-driven payments; partners with TenPay Global (Tencent) on cross-border Agent Pay; Agent Pay for Machines targets automated micro-transactions with partners including Ant International and Checkout.com.",
+    "key_quote": "With Mastercard Agent Pay, we pioneered the technology and framework that makes agentic commerce possible, bringing together tokenized transactions, fraud tools, reach and rich data and insights",
+    "relevance_to_sharp": "Trust infrastructure at the payment-rail level determines which agents are permitted to transact and on which terms, making card-network certification the new 'proof of physical availability' for agent-era commerce.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-01",
+    "title": "Your AI Agent Bought the Wrong Thing. Who Pays?",
+    "url": "https://securityboulevard.com/2026/11/your-ai-agent-bought-the-wrong-thing-who-pays/",
+    "source_type": "analysis",
+    "themes": [
+      "regulatory",
+      "consumer-behavior"
+    ],
+    "date_published": "2026-11",
+    "date_collected": "2026-12-01",
+    "publisher": "Security Boulevard",
+    "summary": "Surveys the November 2026 wave of major US banks (Citi, PNC, Citizens, Wells Fargo, Ally) updating terms to shift liability for third-party AI agent transactions onto consumers; at least five large banks (JPMorgan, Citi, BofA, Wells Fargo, Morgan Stanley) are blocking external AI agents from account access entirely; legal analysis suggests Regulation E places first-instance liability on banks regardless.",
+    "key_quote": "",
+    "relevance_to_sharp": "Consumer liability for AI agent mistakes directly limits willingness to delegate purchases — if agents can harm you financially without recourse, the trust threshold for full purchase delegation rises sharply, limiting how far Sharp's mental availability can be circumvented by agent autonomy.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-02",
+    "title": "Agentic AI Payments: Navigating Consumer Protection, Innovation, and Regulatory",
+    "url": "https://consumerbankers.com/wp-content/uploads/2026/01/CBA-Agentic-Symposium-White-Paper-2026-01v2.pdf",
+    "source_type": "research-report",
+    "themes": [
+      "regulatory",
+      "tech-capability"
+    ],
+    "date_published": "2026-01",
+    "date_collected": "2026-12-01",
+    "publisher": "Consumer Bankers Association",
+    "summary": "Industry white paper from the CBA's agentic commerce symposium addressing unresolved questions of consumer protection, authentication frameworks, liability allocation between consumers and financial institutions, and the gaps that existing human-centric payment laws (Regulation E, UDAAP) create for agent-initiated transactions.",
+    "key_quote": "",
+    "relevance_to_sharp": "Establishes that the entire consumer-protection framework was designed assuming a human buyer; closing that framework gap is a prerequisite for trust-based delegation at scale, limiting the speed at which Sharp's rules can fully invert.",
+    "status": "collected"
   }
 ]

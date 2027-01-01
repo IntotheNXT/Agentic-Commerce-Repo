@@ -866,5 +866,447 @@
     "key_quote": "",
     "relevance_to_sharp": "A concrete, on-screen example of physical availability being rebuilt as a protocol: the agent completes the purchase inside the conversation, so the merchant's catalogue has to already be machine-readable before the moment a shopper asks.",
     "status": "collected"
+  },
+  {
+    "id": "cb-c1-01",
+    "title": "Who wins when AI does the shopping: new evidence on agentic commerce",
+    "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/who-wins-when-ai-does-the-shopping-new-evidence-on-agentic-commerce",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "McKinsey",
+    "summary": "McKinsey's Agentic Commerce Consumer Survey (fielded June 2026, ~21,000 consumers in 11 markets) reports roughly half of consumers now shop with AI and that the share of AI users buying through AI rose from 10% to 17% in the US year over year.",
+    "key_quote": "",
+    "relevance_to_sharp": "Adoption evidence that delegation is moving from research to purchase, which is where agent-side selection criteria start to override human brand memory.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-02",
+    "title": "Shoppers trust AI to research, not to buy: what it means for agentic commerce",
+    "url": "https://www.circana.com/post/shoppers-trust-ai-to-research-not-to-buy-what-it-means-for-agentic-commerce",
+    "source_type": "analysis",
+    "themes": [
+      "consumer-behavior"
+    ],
+    "date_published": "2026-12-11",
+    "date_collected": "2027-01-01",
+    "publisher": "Circana",
+    "summary": "Circana finds 56% of US adult shoppers are comfortable with AI comparing prices but only 16% accept AI completing transactions without their approval; dedicated shopping agents score lower still.",
+    "key_quote": "",
+    "relevance_to_sharp": "Human approval remains the final gate, so mental availability still matters at the confirmation step even while agents shape the consideration set.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-03",
+    "title": "Own the agentic commerce experience (IBM Institute for Business Value)",
+    "url": "https://www.ibm.com/thought-leadership/institute-business-value/en-us/report/agentic-commerce",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior",
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "IBM Institute for Business Value",
+    "summary": "IBM IBV report (with NRF) on consumer use of AI assistants: about 41% use them to research products, 33% to look for reviews and 31% to search for deals.",
+    "key_quote": "",
+    "relevance_to_sharp": "Shows AI assistants are mostly used upstream in research and review reading, exactly where structured data and review quality replace brand salience.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-04",
+    "title": "Synchrony AI in commerce study",
+    "url": "https://www.synchrony.com/AI-in-commerce-study",
+    "source_type": "research-report",
+    "themes": [
+      "consumer-behavior"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Synchrony",
+    "summary": "May 2026 survey of 2,000 US consumers: people will let AI do more for them only when they feel protected, in control and able to approve the final decision.",
+    "key_quote": "",
+    "relevance_to_sharp": "Trust and control conditions define how far purchase delegation can go, limiting how completely agents can replace human preference.",
+    "status": "collected"
+  },
+  {
+    "id": "cb-c1-05",
+    "title": "Adobe: US holiday shopping season to hit record $275.1 billion online",
+    "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+    "source_type": "company-announcement",
+    "themes": [
+      "consumer-behavior",
+      "retailer-impact"
+    ],
+    "date_published": "2026-09",
+    "date_collected": "2027-01-01",
+    "publisher": "Adobe",
+    "summary": "Adobe's 2026 holiday forecast projects $275.1B online spend and AI-referred traffic to US retail sites up about 130% year over year; AI traffic converted markedly better than non-AI traffic in Adobe's data. Pre-season projection, not final results.",
+    "key_quote": "",
+    "relevance_to_sharp": "AI-referred visitors arrive later in the funnel and convert better, consistent with agents pre-selecting brands before any human brand exposure on the retailer site.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-01",
+    "title": "Rewiring demand generation in the age of AI agents",
+    "url": "https://www.bain.com/insights/rewiring-demand-generation-in-age-of-AI-agents/",
+    "source_type": "analysis",
+    "themes": [
+      "brand-strategy"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Bain & Company",
+    "summary": "Bain argues agents favour distinctive, concrete, review-backed attributes over broad brand equity, and recommends a small central team to orchestrate agentic commerce in CPG.",
+    "key_quote": "",
+    "relevance_to_sharp": "Directly reframes Sharp: generic salience matters less to agents, while distinctiveness must be expressed as verifiable attributes.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-02",
+    "title": "Are AI agents strengthening your brand or quietly replacing it?",
+    "url": "https://www.deloitte.com/dk/en/blogs/tech/are-ai-agents-strengthening-your-brand-or-quietly-replacing-it.html",
+    "source_type": "analysis",
+    "themes": [
+      "brand-strategy"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Deloitte",
+    "summary": "Deloitte blog arguing brands should balance optimisation for third-party agent platforms with owned experiences, or risk being replaced by the agent's own framing.",
+    "key_quote": "",
+    "relevance_to_sharp": "Frames the risk that an agent intermediary owns the brand relationship and mental availability shifts to the agent.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-03",
+    "title": "Agentic commerce in CPG: the algorithmic shelf",
+    "url": "https://www.deloitte.com/us/en/industries/consumer/articles/agentic-commerce-in-cpg-algorithmic-shelf.html",
+    "source_type": "analysis",
+    "themes": [
+      "brand-strategy",
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Deloitte",
+    "summary": "Deloitte argues CPG brands without a clear advantage on attributes that matter to agents risk being treated as interchangeable on the 'algorithmic shelf'.",
+    "key_quote": "",
+    "relevance_to_sharp": "Describes a shelf where physical and mental availability are replaced by attribute-level machine comparability.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-04",
+    "title": "In agentic commerce, your brand promise must be provable",
+    "url": "https://martech.org/in-agentic-commerce-your-brand-promise-must-be-provable/",
+    "source_type": "analysis",
+    "themes": [
+      "brand-strategy"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "MarTech",
+    "summary": "MarTech argues brand advantage shifts from perception to verifiable claims, with agent discoverability and comprehension as first metrics.",
+    "key_quote": "",
+    "relevance_to_sharp": "Moves brand value from emotional memory toward machine-verifiable proof.",
+    "status": "collected"
+  },
+  {
+    "id": "br-c1-05",
+    "title": "AI assistants now decide which brands shoppers consider: here's how to win the recommendation",
+    "url": "https://www.entrepreneur.com/business-news/tech/ai-assistants-now-decide-which-brands-shoppers-consider-heres-how-to-win-the-recommendation",
+    "source_type": "news",
+    "themes": [
+      "brand-strategy",
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Entrepreneur",
+    "summary": "Reports that AI assistants shape brand consideration, that a model update can reshuffle brand share without any listing change, and that agents penalise products labelled 'sponsored'. Details from search snippet; verify before citing.",
+    "key_quote": "",
+    "relevance_to_sharp": "Suggests 'AI share of recommendation' is a new salience metric that is unstable and outside the brand's control.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-01",
+    "title": "How retailers can win with AI shopping agents (BCG, 2026)",
+    "url": "https://www.bcg.com/publications/2026/retailers-win-ai-shopping-agents",
+    "source_type": "research-report",
+    "themes": [
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "BCG",
+    "summary": "BCG defines disintermediation as retailers bypassed by AI platforms that run the whole journey, and reports marketplaces account for about 26% of retailers' online GMV on average.",
+    "key_quote": "",
+    "relevance_to_sharp": "Retailer physical availability is decoupled from the sale: a retailer can sell without a visit.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-02",
+    "title": "The agentic tug-of-war: why bots are bad news for retailers",
+    "url": "https://www.idc.com/resource-center/blog/the-agentic-tug-of-war-why-bots-are-bad-news-for-retailers/",
+    "source_type": "analysis",
+    "themes": [
+      "retailer-impact",
+      "consumer-behavior"
+    ],
+    "date_published": "2026-07-15",
+    "date_collected": "2027-01-01",
+    "publisher": "IDC",
+    "summary": "IDC says only about 30.7% use AI chat tools for product discovery and calls agentic buying a lopsided partnership in which retailers carry most risk and new costs.",
+    "key_quote": "",
+    "relevance_to_sharp": "A sceptical counterweight on who captures value in the new shelf.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-03",
+    "title": "Retail's AI bet: risks to data and market share",
+    "url": "https://retaildive.com/news/retails-ai-bet-risks-data-market-share/810202/",
+    "source_type": "news",
+    "themes": [
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Retail Dive",
+    "summary": "Retail Dive reports data ownership and potential disintermediation as the chief risks of external AI commerce for retailers in 2026.",
+    "key_quote": "",
+    "relevance_to_sharp": "Data ownership becomes the retailer's substitute for customer-relationship ownership.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-04",
+    "title": "Amazon edges deeper into agentic commerce with Rufus 'Auto Buy'",
+    "url": "https://www.emarketer.com/content/amazon-edges-deeper-agentic-commerce-rufus-auto-buy",
+    "source_type": "news",
+    "themes": [
+      "retailer-impact",
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "eMarketer",
+    "summary": "Rufus Auto Buy monitors prices about every 30 minutes and buys when a price condition is met, with a 24-hour cancellation window.",
+    "key_quote": "",
+    "relevance_to_sharp": "Price-triggered autonomous purchase removes browsing and brand choice from the moment of purchase.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-05",
+    "title": "Amazon: agentic AI and gen AI shopping (Buy for Me, Rufus)",
+    "url": "https://aboutamazon.com/news/retail/amazon-agentic-ai-gen-ai-shopping",
+    "source_type": "company-announcement",
+    "themes": [
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Amazon",
+    "summary": "Amazon describes Buy for Me, which buys select products from brand sites when Amazon does not stock them, powered by Amazon Nova and Anthropic Claude.",
+    "key_quote": "",
+    "relevance_to_sharp": "An intermediary agent can complete purchases on a brand's own site, so the brand's direct site still counts only if agent-readable.",
+    "status": "collected"
+  },
+  {
+    "id": "rt-c1-06",
+    "title": "OpenAI's agentic commerce ambitions get a reality check",
+    "url": "https://emarketer.com/content/openai-agentic-commerce-ambitions-reality-check",
+    "source_type": "news",
+    "themes": [
+      "retailer-impact",
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "eMarketer",
+    "summary": "eMarketer reports, citing The Information, that OpenAI walked back plans for direct in-ChatGPT checkout in favour of third-party apps completing purchases.",
+    "key_quote": "",
+    "relevance_to_sharp": "Suggests checkout control may stay with merchants, preserving retailer physical availability.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-01",
+    "title": "EU Consumer Package 2: agentic commerce and the Digital Fairness Act",
+    "url": "https://www.freshfields.com/en/our-thinking/blogs/technology-quotient/eu-consumer-package-2-agentic-commerce-how-the-digital-fairness-act-would-re-102ofbp",
+    "source_type": "analysis",
+    "themes": [
+      "regulatory"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Freshfields",
+    "summary": "Law-firm analysis of how the proposed Digital Fairness Act would regulate agentic commerce; financial services are excluded so payment law still governs unauthorised-payment liability.",
+    "key_quote": "",
+    "relevance_to_sharp": "Regulation of agent-side manipulation and dark patterns would shape how brands may influence an agent.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-02",
+    "title": "When AI starts to transact: the legal architecture for agentic commerce",
+    "url": "https://www.freshfields.com/zh/our-thinking/campaigns/2027-data-law-trends/when-ai-starts-to-transact-the-legal-architecture-for-agentic-commerce",
+    "source_type": "analysis",
+    "themes": [
+      "regulatory"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Freshfields",
+    "summary": "Freshfields notes no single law governs agentic commerce and that no jurisdiction yet recognises a distinct 'agent-initiated transaction'; liability for agents exceeding authority is unresolved.",
+    "key_quote": "",
+    "relevance_to_sharp": "Unsettled liability raises the value of machine-readable trust and authorisation signals.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-03",
+    "title": "AI shopping agents pose novel liability, authorization risks",
+    "url": "https://news.bloomberglaw.com/banking-law/ai-shopping-agents-pose-novel-liability-authorization-risks",
+    "source_type": "news",
+    "themes": [
+      "regulatory",
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Bloomberg Law",
+    "summary": "Reports firms are working out who is liable for agent purchases, notes Target's March terms treat an authorised agent's selections as the customer's, and that stablecoin payments allow no chargebacks.",
+    "key_quote": "",
+    "relevance_to_sharp": "Merchant terms shifting responsibility to the consumer show trust rules being rewritten for agents.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-04",
+    "title": "Legal risks behind agentic commerce",
+    "url": "https://www.deloitte.com/us/en/services/consulting/articles/legal-risks-behind-agentic-commerce.html",
+    "source_type": "analysis",
+    "themes": [
+      "regulatory"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Deloitte",
+    "summary": "Deloitte warns agent purchases without explicit approval may be disputed as unauthorised under chargeback frameworks and recommends updated terms, limits and authorisation processes.",
+    "key_quote": "",
+    "relevance_to_sharp": "Authorisation and dispute rules become a new trust layer between agent and merchant.",
+    "status": "collected"
+  },
+  {
+    "id": "rg-c1-05",
+    "title": "When AI clicks 'pay': emerging compliance risks in agentic commerce",
+    "url": "https://natlawreview.com/article/when-ai-clicks-pay-emerging-compliance-risks-agentic-commerce",
+    "source_type": "analysis",
+    "themes": [
+      "regulatory"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "National Law Review",
+    "summary": "Law-review commentary on compliance risks when AI agents initiate payments.",
+    "key_quote": "",
+    "relevance_to_sharp": "Compliance duties fall on merchants and platforms, not only brands.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-01",
+    "title": "Visa introduces card specification and SDK for Machine Payments Protocol",
+    "url": "https://corporate.visa.com/en/sites/visa-perspectives/innovation/visa-card-specification-sdk-for-machine-payments-protocol.html",
+    "source_type": "company-announcement",
+    "themes": [
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Visa",
+    "summary": "Visa announces a card specification and SDK extending the Machine Payments Protocol, positioned as protocol-agnostic alongside x402.",
+    "key_quote": "",
+    "relevance_to_sharp": "Payment protocol integration is a prerequisite for being purchasable by an agent.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-02",
+    "title": "How agentic commerce protocols enable secure AI payments",
+    "url": "https://www.mastercard.com/global/en/business/artificial-intelligence/mastercard-agent-pay/insights/how-agentic-commerce-protocols-enable-secure-ai-payments.html",
+    "source_type": "company-announcement",
+    "themes": [
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Mastercard",
+    "summary": "Mastercard explains how Agent Pay works with agentic commerce protocols including OpenAI's ACP.",
+    "key_quote": "",
+    "relevance_to_sharp": "Tokenised credentials and verified agent identity form the machine-readable trust layer.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-03",
+    "title": "The four models of agentic commerce",
+    "url": "https://www.adyen.com/knowledge-hub/the-four-models-of-agentic-commerce",
+    "source_type": "analysis",
+    "themes": [
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Adyen",
+    "summary": "Adyen sets out four models of agentic commerce; separately Adyen reported agentic commerce under 0.5% of ecommerce transactions on its platform over BFCM.",
+    "key_quote": "",
+    "relevance_to_sharp": "Payments-platform data tempers adoption hype while showing integration patterns.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-04",
+    "title": "AI-powered commerce in 2026: what's ready, what isn't (Mollie)",
+    "url": "https://www.mollie.com/growth/ai-powered-commerce",
+    "source_type": "analysis",
+    "themes": [
+      "tech-capability",
+      "regulatory"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Mollie",
+    "summary": "Mollie (watch-source) assesses which agentic-commerce components are ready for European merchants, with support for ACP and AP2.",
+    "key_quote": "",
+    "relevance_to_sharp": "European payments view on readiness of protocol and payment layers.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-05",
+    "title": "Shopify Agentic Storefronts",
+    "url": "https://shopify.com/agentic-storefronts",
+    "source_type": "company-announcement",
+    "themes": [
+      "tech-capability",
+      "retailer-impact"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "Shopify",
+    "summary": "Shopify's Agentic Storefronts channel syndicates Shopify Catalog product data to AI platforms (OpenAI, Google, Microsoft, Meta), with per-channel control of direct checkout.",
+    "key_quote": "",
+    "relevance_to_sharp": "Catalogue data quality becomes the entry ticket to the agent shelf.",
+    "status": "collected"
+  },
+  {
+    "id": "tc-c1-06",
+    "title": "Google Cloud Next drew a roadmap for agentic commerce (PwC)",
+    "url": "https://www.pwc.com/us/en/technology/alliances/library/roadmap-for-agentic-commerce.html",
+    "source_type": "analysis",
+    "themes": [
+      "tech-capability"
+    ],
+    "date_published": "",
+    "date_collected": "2027-01-01",
+    "publisher": "PwC",
+    "summary": "PwC's reading of Google Cloud Next announcements as a roadmap for agentic commerce, including UCP and AP2.",
+    "key_quote": "",
+    "relevance_to_sharp": "Google's protocol stack defines how discovery, checkout and payment are standardised.",
+    "status": "collected"
   }
 ]
